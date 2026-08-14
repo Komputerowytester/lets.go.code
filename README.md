@@ -11,7 +11,7 @@ backend — see [Bilingual support](#bilingual-support-plen) below.
 ## Why a single page, not multiple pages
 
 This is a single-page site with anchor navigation (`#services`, `#process`,
-`#contact`) rather than separate pages. For a marketing site of this size
+`#ai`, `#contact`) rather than separate pages. For a marketing site of this size
 (one audience, one funnel toward "contact us"), a single page:
 
 - keeps the whole pitch scannable in one scroll, which is how most visitors
@@ -48,15 +48,36 @@ and `twitter:image` meta tags, which social crawlers cannot resolve relatively.
 They point at `https://komputerowytester.github.io/lets.go.code/` — update them
 if the repo is renamed or moved to a custom domain.
 
+## Positioning
+
+The copy is deliberately written as a **new studio**: the hero says so, and the
+hero stat reads **3 websites delivered** rather than an inflated number. If that
+count changes, update it in **two** places — the `<span class="stat-num">` in
+`index.html` and, if the wording changes, `hero.stat1` in both language blocks
+of `js/i18n.js`.
+
+The **AI** section states the studio's position plainly: we work *with* AI —
+comparing approaches, second opinions on accessibility and performance, quick
+research, an extra pass over finished work — but the code itself is still typed
+by hand, with no generated bundles and nothing in the repo that can't be
+explained line by line. The same framing is echoed in the hero stat
+(`100% hand-written code`), the "Development" service card, the "Build" process
+step, and the hero terminal animation (`pairing with ai` → `writing code by
+hand`). Keep those consistent if you reword any of them: the whole point is
+that AI is a collaborator, not the author.
+
 ## Sections
 
 The page currently has: **Hero**, **Services** (4 cards), **Process** (4-step
-timeline), and **Contact** (form + details). The Portfolio/Projects grid and
+timeline), **AI** (3 cards), and **Contact** (form + details). Background
+rhythm alternates Services (`.section-alt`) → Process → AI (`.section-alt`) →
+Contact, so Contact stays on the plain background where the elevated form card
+reads clearly against it. The Portfolio/Projects grid and
 the Testimonials section have been removed — their HTML, CSS (`.project-*`,
 `.thumb-*`, `.tags`, `.quote-card`, `.avatar`), and nav/footer anchor links
-are gone, and the Process section now carries the alternating background
-(`.section-alt`) that Portfolio used to, so the page still reads with clear
-visual rhythm instead of looking like a chunk is missing.
+are gone, and the remaining sections were re-banded as described above, so the
+page still reads with clear visual rhythm instead of looking like a chunk is
+missing.
 
 If you want to bring either section back later, `images/README.md` still has
 some real screenshots dropped in (`images/1.png`–`4.png`) that could seed a
@@ -109,8 +130,10 @@ since the translator overwrites the HTML text on load):
 
 - **Brand / copy** — hero heading, tagline, and section copy near the top of
   each `<section>`.
-- **Services** — the 4 cards under `id="services"`; icons are inline SVGs,
-  swap the `<path>` data or the whole `<svg>` block.
+- **Services / AI** — the 4 cards under `id="services"` and the 3 under
+  `id="ai"`; icons are inline SVGs, swap the `<path>` data or the whole `<svg>`
+  block. Card grids use `.grid-4` / `.grid-3`, which collapse to 2 columns at
+  980px and 1 column at 760px.
 - **Process steps, contact details, social links** — edit the text/links
   directly in their sections (and the corresponding keys in `js/i18n.js`).
 - **Colors / fonts** — edit the CSS custom properties at the top of

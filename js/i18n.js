@@ -6,8 +6,8 @@
  */
 window.LGC_I18N = {
   en: {
-    "meta.title": "lets.go.code — Fast, modern websites for growing businesses",
-    "meta.description": "lets.go.code is a freelance web studio building fast, modern, accessible websites for small businesses and startups — from design to launch.",
+    "meta.title": "lets.go.code — A new web studio building fast, modern websites",
+    "meta.description": "lets.go.code is a new freelance web studio building fast, modern, accessible websites for small businesses and startups. We work with AI — and still write every line by hand.",
 
     "a11y.skipLink": "Skip to content",
     "a11y.home": "lets.go.code — home",
@@ -20,6 +20,7 @@ window.LGC_I18N = {
 
     "nav.services": "Services",
     "nav.process": "Process",
+    "nav.ai": "AI",
     "nav.contact": "Contact",
     "nav.cta": "Get a quote",
     "nav.open": "Open menu",
@@ -28,12 +29,12 @@ window.LGC_I18N = {
     "theme.toLight": "Switch to light theme",
     "theme.toDark": "Switch to dark theme",
 
-    "hero.eyebrow": "// web design & development studio",
-    "hero.title": "We build fast, modern websites that grow your business.",
-    "hero.lede": "From first sketch to production deploy — lets.go.code designs, builds, and ships clean, high-performance websites for small businesses, startups, and indie brands.",
+    "hero.eyebrow": "// new web studio — open for projects",
+    "hero.title": "A new studio building fast, modern websites.",
+    "hero.lede": "lets.go.code is young on purpose: three sites live so far, each one taken from first sketch to production deploy by hand. Being new means you get our full attention rather than a slot in a queue — and a studio that still treats every project as the one worth showing off.",
     "hero.ctaPrimary": "Start a project",
     "hero.ctaSecondary": "How we work",
-    "hero.stat1": "projects shipped",
+    "hero.stat1": "websites delivered",
     "hero.stat2": "avg. load time",
     "hero.stat3": "hand-written code",
 
@@ -57,9 +58,19 @@ window.LGC_I18N = {
     "process.step2.title": "Design",
     "process.step2.desc": "Wireframes and visual design tailored to your brand — reviewed with you at every step.",
     "process.step3.title": "Build",
-    "process.step3.desc": "Clean, hand-written, performance-first code — responsive and accessible by default.",
+    "process.step3.desc": "Clean, hand-written, performance-first code — responsive and accessible by default. AI is a sounding board, not the author.",
     "process.step4.title": "Launch",
     "process.step4.desc": "We deploy, test across devices, and hand off with docs so your business can keep growing.",
+
+    "ai.eyebrow": "// how we work with AI",
+    "ai.title": "We work with AI — and still write every line by hand",
+    "ai.lede": "AI is a good colleague to think out loud with. We use it to weigh approaches, pressure-test our own decisions, and catch the edge case we missed at 11pm. What it does not do is type for us: every line of markup, CSS, and JavaScript we ship is written by hand, because code you did not write is code you cannot fix.",
+    "ai.card1.title": "Where AI helps",
+    "ai.card1.desc": "Comparing approaches before we commit to one, second opinions on accessibility and performance, quick research, and an extra pass over work we have already written.",
+    "ai.card2.title": "What stays hand-written",
+    "ai.card2.desc": "The code itself — all of it. No generated bundles, no framework dragged in to skip the hard part, nothing in the repo we cannot explain line by line.",
+    "ai.card3.title": "What it means for you",
+    "ai.card3.desc": "A small, readable codebase owned by the people who actually built it. Ask us why any line is there and you will get an answer, not a shrug.",
 
     "contact.eyebrow": "// get in touch",
     "contact.title": "Let's build something",
@@ -89,17 +100,18 @@ window.LGC_I18N = {
     "terminalLines": [
       "$ lets.go.code --new-project\n",
       "> discovering requirements... done\n",
-      "> designing UI...          done\n",
-      "> writing code...          done\n",
-      "> running tests...         done\n",
-      "> deploying...             done\n",
+      "> designing UI...             done\n",
+      "> pairing with ai...          done\n",
+      "> writing code by hand...     done\n",
+      "> running tests...            done\n",
+      "> deploying...                done\n",
       "> live at your-domain.com ✨\n"
     ]
   },
 
   pl: {
-    "meta.title": "lets.go.code — Szybkie, nowoczesne strony internetowe dla rozwijających się firm",
-    "meta.description": "lets.go.code to studio webowe, które projektuje i tworzy szybkie, nowoczesne i dostępne strony internetowe dla małych firm i startupów — od projektu po wdrożenie.",
+    "meta.title": "lets.go.code — Nowe studio tworzące szybkie, nowoczesne strony internetowe",
+    "meta.description": "lets.go.code to nowe studio webowe, które projektuje i tworzy szybkie, nowoczesne i dostępne strony internetowe dla małych firm i startupów. Pracujemy z AI — a kod nadal piszemy ręcznie.",
 
     "a11y.skipLink": "Przejdź do treści",
     "a11y.home": "lets.go.code — strona główna",
@@ -112,6 +124,7 @@ window.LGC_I18N = {
 
     "nav.services": "Usługi",
     "nav.process": "Proces",
+    "nav.ai": "AI",
     "nav.contact": "Kontakt",
     "nav.cta": "Wyceń projekt",
     "nav.open": "Otwórz menu",
@@ -120,12 +133,12 @@ window.LGC_I18N = {
     "theme.toLight": "Przełącz na jasny motyw",
     "theme.toDark": "Przełącz na ciemny motyw",
 
-    "hero.eyebrow": "// projektowanie i tworzenie stron internetowych",
-    "hero.title": "Budujemy szybkie, nowoczesne strony internetowe, które rozwijają Twój biznes.",
-    "hero.lede": "Od pierwszego szkicu po wdrożenie produkcyjne — lets.go.code projektuje, tworzy i wdraża czyste, wydajne strony internetowe dla małych firm, startupów i niezależnych marek.",
+    "hero.eyebrow": "// nowe studio webowe — przyjmujemy projekty",
+    "hero.title": "Nowe studio, które tworzy szybkie, nowoczesne strony internetowe.",
+    "hero.lede": "lets.go.code jest młodym studiem i nie ukrywamy tego: jak dotąd trzy działające strony, każda doprowadzona ręcznie od pierwszego szkicu po wdrożenie produkcyjne. Bycie nowym oznacza, że dostajesz naszą pełną uwagę zamiast miejsca w kolejce — i studio, dla którego każdy projekt wciąż jest wizytówką.",
     "hero.ctaPrimary": "Rozpocznij projekt",
     "hero.ctaSecondary": "Jak pracujemy",
-    "hero.stat1": "zrealizowanych projektów",
+    "hero.stat1": "zrealizowane strony",
     "hero.stat2": "śr. czas ładowania",
     "hero.stat3": "kodu pisanego ręcznie",
 
@@ -149,9 +162,19 @@ window.LGC_I18N = {
     "process.step2.title": "Projektowanie",
     "process.step2.desc": "Makiety i projekt wizualny dopasowany do Twojej marki — konsultowany z Tobą na każdym etapie.",
     "process.step3.title": "Budowa",
-    "process.step3.desc": "Czysty, ręcznie pisany kod nastawiony na wydajność — responsywny i dostępny od podstaw.",
+    "process.step3.desc": "Czysty, ręcznie pisany kod nastawiony na wydajność — responsywny i dostępny od podstaw. AI jest doradcą, nie autorem.",
     "process.step4.title": "Uruchomienie",
     "process.step4.desc": "Wdrażamy, testujemy na różnych urządzeniach i przekazujemy dokumentację, aby Twój biznes mógł dalej rosnąć.",
+
+    "ai.eyebrow": "// jak pracujemy z AI",
+    "ai.title": "Pracujemy z AI — a kod nadal piszemy ręcznie",
+    "ai.lede": "AI to dobry rozmówca do myślenia na głos. Korzystamy z niego, żeby porównać podejścia, skonfrontować własne decyzje i wyłapać przypadek brzegowy, który umknął nam o 23:00. Czego nie robi, to pisanie za nas: każda linia HTML, CSS i JavaScriptu, którą wdrażamy, powstaje ręcznie — bo kodu, którego się nie napisało, nie da się później naprawić.",
+    "ai.card1.title": "W czym pomaga AI",
+    "ai.card1.desc": "Porównanie podejść, zanim wybierzemy jedno, druga opinia w sprawie dostępności i wydajności, szybkie sprawdzenie dokumentacji i dodatkowy przegląd tego, co już napisaliśmy.",
+    "ai.card2.title": "Co piszemy ręcznie",
+    "ai.card2.desc": "Sam kod — w całości. Żadnych generowanych paczek, żadnego frameworka wciągniętego po to, by ominąć trudniejszy fragment, niczego w repozytorium, czego nie umiemy wyjaśnić linia po linii.",
+    "ai.card3.title": "Co to znaczy dla Ciebie",
+    "ai.card3.desc": "Mały, czytelny kod w rękach osób, które naprawdę go napisały. Zapytaj, po co jest dowolna linia, a dostaniesz odpowiedź, a nie wzruszenie ramion.",
 
     "contact.eyebrow": "// skontaktuj się",
     "contact.title": "Zbudujmy coś razem",
@@ -180,11 +203,12 @@ window.LGC_I18N = {
 
     "terminalLines": [
       "$ lets.go.code --nowy-projekt\n",
-      "> analiza wymagań...       gotowe\n",
-      "> projektowanie UI...      gotowe\n",
-      "> pisanie kodu...          gotowe\n",
-      "> testowanie...            gotowe\n",
-      "> wdrażanie...             gotowe\n",
+      "> analiza wymagań...          gotowe\n",
+      "> projektowanie UI...         gotowe\n",
+      "> konsultacja z ai...         gotowe\n",
+      "> pisanie kodu ręcznie...     gotowe\n",
+      "> testowanie...               gotowe\n",
+      "> wdrażanie...                gotowe\n",
       "> działa na twoja-domena.pl ✨\n"
     ]
   }

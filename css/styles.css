@@ -355,6 +355,7 @@ h3 { font-size: 1.15rem; }
 
 .grid { display: grid; gap: 1.5rem; margin-top: 2.5rem; }
 .grid-4 { grid-template-columns: repeat(4, 1fr); }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
 
 /* ---------- Service cards ---------- */
 .card {
@@ -365,6 +366,9 @@ h3 { font-size: 1.15rem; }
   transition: transform .25s var(--ease), border-color .25s var(--ease), box-shadow .25s var(--ease);
 }
 .card:hover { transform: translateY(-4px); border-color: var(--accent); box-shadow: var(--shadow); }
+/* On an .section-alt band the card would otherwise be the same colour as the
+   section behind it, leaving only the 1px border to separate them. */
+.section-alt .card { background: var(--bg-elevated-2); }
 .card-icon {
   width: 42px; height: 42px;
   display: flex; align-items: center; justify-content: center;
@@ -491,6 +495,7 @@ h3 { font-size: 1.15rem; }
 /* ---------- Responsive ---------- */
 @media (max-width: 980px) {
   .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
   .timeline { grid-template-columns: repeat(2, 1fr); }
   .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
   /* Two hero columns get too narrow to read on tablets, so stack here
@@ -532,7 +537,7 @@ h3 { font-size: 1.15rem; }
   .section { padding: 3.75rem 0; }
   .grid { margin-top: 2rem; }
   .timeline { margin-top: 2rem; }
-  .grid-4, .timeline { grid-template-columns: 1fr; }
+  .grid-4, .grid-3, .timeline { grid-template-columns: 1fr; }
 
   .contact-form { padding: 1.4rem; }
 }
