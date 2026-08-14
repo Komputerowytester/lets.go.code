@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0a0e14" id="meta-theme-color">
+
+<!--
+  Runs before the stylesheet so the stored theme/language are applied on the
+  very first paint (no flash of the wrong theme). Everything else lives in
+  js/main.js — keep the storage keys below in sync with LANG_KEY/THEME_KEY there.
+-->
+<script>
+(function () {
+  var root = document.documentElement;
+  root.classList.add("js");
+  try {
+    var theme = localStorage.getItem("lgc-theme");
+    if (theme === "light" || theme === "dark") root.setAttribute("data-theme", theme);
+
+    var lang = localStorage.getItem("lgc-lang");
+    if (lang === "en" || lang === "pl") root.setAttribute("lang", lang);
+
+    var isLight = theme === "light" ||
+      (theme !== "dark" && window.matchMedia("(prefers-color-scheme: light)").matches);
+    var meta = document.getElementById("meta-theme-color");
+    if (meta) meta.setAttribute("content", isLight ? "#f6f8fa" : "#0a0e14");
+  } catch (e) { /* storage unavailable — fall through to the defaults */ }
+})();
+</script>
+
+<title data-i18n="meta.title">lets.go.code — Fast, modern websites for growing businesses</title>
+<meta name="description" id="meta-description" content="lets.go.code is a freelance web studio building fast, modern, accessible websites for small businesses and startups — from design to launch.">
+<link rel="canonical" href="https://komputerowytester.github.io/lets.go.code/">
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="lets.go.code">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:title" content="lets.go.code — Fast, modern websites for growing businesses">
+<meta property="og:description" content="A freelance web studio building fast, modern, accessible websites for small businesses and startups.">
+<meta property="og:url" content="https://komputerowytester.github.io/lets.go.code/">
+<meta property="og:image" content="https://komputerowytester.github.io/lets.go.code/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="lets.go.code — web design and development studio">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="lets.go.code — Fast, modern websites for growing businesses">
+<meta name="twitter:description" content="A freelance web studio building fast, modern, accessible websites for small businesses and startups.">
+<meta name="twitter:image" content="https://komputerowytester.github.io/lets.go.code/images/og-image.png">
+
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+
+<link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main" data-i18n="a11y.skipLink">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" data-i18n-aria="a11y.home" aria-label="lets.go.code — home">
+      <span class="logo-seg">lets<span class="logo-dot">.</span></span><span class="logo-seg logo-accent">go<span class="logo-dot">.</span></span><span class="logo-seg">code</span>
+    </a>
+
+    <nav class="site-nav" id="site-nav" data-i18n-aria="a11y.primaryNav" aria-label="Primary">
+      <ul>
+        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#process" data-i18n="nav.process">Process</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-toggle" id="lang-toggle" role="group" data-i18n-aria="a11y.langGroup" aria-label="Language">
+        <button type="button" class="lang-option" id="lang-en" data-lang="en" lang="en" aria-pressed="true">EN</button>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <button type="button" class="lang-option" id="lang-pl" data-lang="pl" lang="pl" aria-pressed="false">PL</button>
+      </div>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light theme">
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+      <a class="btn btn-primary btn-small" href="#contact" data-i18n="nav.cta">Get a quote</a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div class="hero-copy reveal">
+        <p class="eyebrow" data-i18n="hero.eyebrow">// web design &amp; development studio</p>
+        <h1 id="hero-title" data-i18n="hero.title">We build fast, modern websites that grow your business.</h1>
+        <p class="hero-lede" data-i18n="hero.lede">
+          From first sketch to production deploy — lets.go.code designs, builds, and ships
+          clean, high-performance websites for small businesses, startups, and indie brands.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact" data-i18n="hero.ctaPrimary">Start a project</a>
+          <a class="btn btn-ghost" href="#process" data-i18n="hero.ctaSecondary">How we work</a>
+        </div>
+        <ul class="hero-stats" data-i18n-aria="a11y.heroStats" aria-label="Studio highlights">
+          <li><span class="stat-num">40+</span><span class="stat-label" data-i18n="hero.stat1">projects shipped</span></li>
+          <li><span class="stat-num">&lt;1.5s</span><span class="stat-label" data-i18n="hero.stat2">avg. load time</span></li>
+          <li><span class="stat-num">100%</span><span class="stat-label" data-i18n="hero.stat3">hand-written code</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <div class="terminal">
+          <div class="terminal-bar">
+            <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+            <span class="terminal-title">zsh — lets.go.code</span>
+          </div>
+          <pre class="terminal-body"><code id="terminal-output"></code><span class="cursor">&#9608;</span></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section" aria-labelledby="services-title">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="services.eyebrow">// what we do</p>
+      <h2 id="services-title" data-i18n="services.title">Services</h2>
+      <p class="section-lede" data-i18n="services.lede">Everything you need to go from idea to a live, working website.</p>
+
+      <div class="grid grid-4">
+        <article class="card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><circle cx="6.5" cy="6.5" r=".6" fill="currentColor" stroke="none"/></svg>
+          </div>
+          <h3 data-i18n="services.card1.title">Website Design</h3>
+          <p data-i18n="services.card1.desc">Custom, brand-driven interfaces — wireframes to pixel-perfect design systems that feel unmistakably yours.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="8 6 3 12 8 18"/><polyline points="16 6 21 12 16 18"/></svg>
+          </div>
+          <h3 data-i18n="services.card2.title">Development</h3>
+          <p data-i18n="services.card2.desc">Hand-built, fast-loading front ends with clean semantic markup — no bloated frameworks unless you need them.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+          </div>
+          <h3 data-i18n="services.card3.title">E-commerce</h3>
+          <p data-i18n="services.card3.desc">Product catalogs, checkout flows, and storefronts built to convert — integrated with the platform of your choice.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1.04 1.56V21a2 2 0 0 1-4 0v-.09A1.7 1.7 0 0 0 9 19.4a1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.56-1.04H3a2 2 0 0 1 0-4h.09A1.7 1.7 0 0 0 4.6 9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1.04-1.56V3a2 2 0 0 1 4 0v.09A1.7 1.7 0 0 0 15 4.6a1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.4 9a1.7 1.7 0 0 0 1.56 1.04H21a2 2 0 0 1 0 4h-.09A1.7 1.7 0 0 0 19.4 15Z"/></svg>
+          </div>
+          <h3 data-i18n="services.card4.title">Maintenance &amp; SEO</h3>
+          <p data-i18n="services.card4.desc">Ongoing updates, performance tuning, and on-page SEO to keep your site fast, secure, and easy to find.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="section section-alt" aria-labelledby="process-title">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="process.eyebrow">// how we work</p>
+      <h2 id="process-title" data-i18n="process.title">Process</h2>
+      <p class="section-lede" data-i18n="process.lede">A straightforward path from first call to launch day.</p>
+
+      <ol class="timeline">
+        <li class="timeline-step reveal">
+          <span class="step-num">01</span>
+          <h3 data-i18n="process.step1.title">Discover</h3>
+          <p data-i18n="process.step1.desc">We learn about your business, goals, and audience to scope the right site.</p>
+        </li>
+        <li class="timeline-step reveal">
+          <span class="step-num">02</span>
+          <h3 data-i18n="process.step2.title">Design</h3>
+          <p data-i18n="process.step2.desc">Wireframes and visual design tailored to your brand — reviewed with you at every step.</p>
+        </li>
+        <li class="timeline-step reveal">
+          <span class="step-num">03</span>
+          <h3 data-i18n="process.step3.title">Build</h3>
+          <p data-i18n="process.step3.desc">Clean, hand-written, performance-first code — responsive and accessible by default.</p>
+        </li>
+        <li class="timeline-step reveal">
+          <span class="step-num">04</span>
+          <h3 data-i18n="process.step4.title">Launch</h3>
+          <p data-i18n="process.step4.desc">We deploy, test across devices, and hand off with docs so you can keep growing.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section" aria-labelledby="contact-title">
+    <div class="wrap contact-grid">
+      <div class="reveal">
+        <p class="eyebrow" data-i18n="contact.eyebrow">// get in touch</p>
+        <h2 id="contact-title" data-i18n="contact.title">Let's build something</h2>
+        <p class="section-lede" data-i18n="contact.lede">Tell us a bit about your project and we'll get back to you within one business day.</p>
+
+        <ul class="contact-details">
+          <li>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h20v12H2z"/><path d="M22 6 12 13 2 6"/></svg>
+            <a class="contact-email" href="mailto:Komputerowytester@gmail.com">Komputerowytester@gmail.com</a>
+          </li>
+          <li>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 4.5 3.5 11l6 2.5 2.5 6 8.5-15Z"/></svg>
+            <span data-i18n="contact.location">Remote — working with clients worldwide</span>
+          </li>
+        </ul>
+
+        <ul class="social-links" data-i18n-aria="a11y.socialContact" aria-label="lets.go.code on social media">
+          <li>
+            <a href="https://github.com/Komputerowytester" data-i18n-aria="contact.social.github" aria-label="lets.go.code on GitHub">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .26.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <form class="contact-form reveal" id="contact-form" novalidate>
+        <div class="form-row">
+          <label for="name" data-i18n="contact.form.name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+        </div>
+        <div class="form-row">
+          <label for="email" data-i18n="contact.form.email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+        <div class="form-row">
+          <label for="project-type" data-i18n="contact.form.projectType">Project type</label>
+          <select id="project-type" name="project-type">
+            <option value="new-website" data-i18n="contact.form.opt.new">New website</option>
+            <option value="redesign" data-i18n="contact.form.opt.redesign">Redesign</option>
+            <option value="ecommerce" data-i18n="contact.form.opt.ecommerce">E-commerce</option>
+            <option value="maintenance-seo" data-i18n="contact.form.opt.maintenance">Maintenance / SEO</option>
+            <option value="other" data-i18n="contact.form.opt.other">Other</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="message" data-i18n="contact.form.message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" data-i18n="contact.form.submit">Send message</button>
+        <p class="form-hint" data-i18n="contact.form.hint">Sending opens your email app with the message pre-filled — nothing is stored on this site.</p>
+        <p class="form-note" id="form-note" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a class="logo logo-small" href="#top" data-i18n-aria="a11y.home" aria-label="lets.go.code — home">
+      <span class="logo-seg">lets<span class="logo-dot">.</span></span><span class="logo-seg logo-accent">go<span class="logo-dot">.</span></span><span class="logo-seg">code</span>
+    </a>
+
+    <nav data-i18n-aria="a11y.footerNav" aria-label="Footer">
+      <ul class="footer-nav">
+        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#process" data-i18n="nav.process">Process</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <ul class="social-links" data-i18n-aria="a11y.socialFooter" aria-label="lets.go.code on social media">
+      <li>
+        <a href="https://github.com/Komputerowytester" data-i18n-aria="contact.social.github" aria-label="lets.go.code on GitHub">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .26.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+        </a>
+      </li>
+    </ul>
+
+    <p class="copyright">&copy; <span id="year">2026</span> lets.go.code. <span data-i18n="footer.rights">All rights reserved.</span></p>
+  </div>
+</footer>
+
+<script src="./js/i18n.js"></script>
+<script src="./js/main.js"></script>
+</body>
+</html>
