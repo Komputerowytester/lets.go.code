@@ -7,14 +7,9 @@
   in this folder the site actually points at, and it is only fetched by social
   crawlers, never by visitors loading the page. Replace it with your own art at
   the same size and no markup changes are needed.
-- `1.png`–`4.png` — screenshots of previous client/example sites (e.g. a 3D
-  printing shop, a Minecraft community site, and a couple of freelance
-  portfolio homepages). They aren't referenced anywhere in `index.html` right
-  now — the current page has no Portfolio/Projects section (see the main
-  `README.md`), so there's no grid for them to sit in. They're also full-size
-  and uncompressed (~1.5 MB together), so compress them before using them on
-  the page. Keep them here if you plan to rebuild a portfolio section later;
-  otherwise feel free to delete them.
+- `portfolio-1.webp`–`portfolio-3.webp` — compressed (960 px wide) screenshots of the
+  owner's three recent websites (3D printing shop, Minecraft community site,
+  freelance portfolio), used in the Portfolio section of `index.html`.
 - `README.md` — this file.
 
 ## Adding images back into the page
@@ -22,7 +17,7 @@
 - **Portfolio screenshots** — if you re-add a projects/portfolio section,
   reference images like:
   ```html
-  <img src="./images/1.png" alt="Descriptive alt text for this project" loading="lazy" decoding="async" width="1200" height="750">
+  <img src="./images/portfolio-1.webp" alt="Descriptive alt text for this project" loading="lazy" decoding="async" width="1200" height="750">
   ```
   Keep `loading="lazy"` on every image below the fold, and set `width`/`height`
   so the browser can reserve space and avoid layout shift.

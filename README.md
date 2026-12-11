@@ -5,8 +5,16 @@ building websites for clients. Plain HTML5 + CSS3 + vanilla JS — no
 frameworks, no bundler, no build step. Open `index.html` directly in a
 browser or serve it from any static host, including GitHub Pages.
 
-The site is **bilingual (English / Polish)**, switched client-side with no
-backend — see [Bilingual support](#bilingual-support-plen) below.
+The site is **Polish only** (`lang="pl"`), green-themed, and targets
+https://letsgocode.pl/. Sections: Hero, Portfolio, Services, Process, FAQ, Contact.
+
+**Open placeholders:** `[TELEFON]`, `[GODZINY OTWARCIA]` and the portfolio links
+(`[PORTFOLIO LINK]` comment in `index.html`). The contact form uses `mailto:`
+(no backend), so it is not a live form service. Deploy to home.pl is a separate,
+owner-approved step; add a `CNAME` only then.
+
+> Note: the sections below were written for the earlier bilingual version; the
+> language toggle and `js/i18n.js` no longer exist.
 
 ## Why a single page, not multiple pages
 
