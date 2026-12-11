@@ -223,7 +223,7 @@ h3 { font-size: 1.15rem; }
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 38px; height: 38px;
+  width: 44px; height: 44px;
   border-radius: 50%;
   border: 1px solid var(--border);
   background: var(--bg-elevated);
@@ -250,7 +250,7 @@ h3 { font-size: 1.15rem; }
   flex-direction: column;
   justify-content: center;
   gap: 5px;
-  width: 38px; height: 38px;
+  width: 44px; height: 44px;
   border: 1px solid var(--border);
   border-radius: 8px;
   background: var(--bg-elevated);
@@ -402,7 +402,7 @@ h3 { font-size: 1.15rem; }
 
 .social-links { display: flex; gap: .8rem; }
 .social-links a {
-  width: 38px; height: 38px;
+  width: 44px; height: 44px;
   display: flex; align-items: center; justify-content: center;
   border-radius: 50%;
   border: 1px solid var(--border);
